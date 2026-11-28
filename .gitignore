@@ -1,7 +1,5 @@
-# AI provider configs (local)
-.claude/*.local.*
-
-# Temporary files
+# Temporary and local-only files
 tmp/
+**/*.local.*
 **/logs/
 .DS_Store
