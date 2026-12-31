@@ -1,26 +1,21 @@
-# Contributing guidelines
+# Contributing
 
-**Thanks for taking the time to contribute!**
+Thanks for taking the time to contribute.
 
-## Getting started
+## Before you start
 
-- Read this first: [A Step by Step Guide to Making Your First GitHub Contribution](https://codeburst.io/a-step-by-step-guide-to-making-your-first-github-contribution-5302260a2940).
+Check the target repository's README and existing issues for project-specific guidance. For substantial changes, consider opening an issue to discuss your approach.
 
-## Submitting changes
+Learn: [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/).
 
-By submitting changes to this repo you are also acknowledging and agree to the terms in both the [Developer Certificate of Origin (DCO) 1.1](https://developercertificate.org), the LICENSE file in the code repository, and [GitHub site policy](https://docs.github.com/en/site-policy).  License types vary across FaciōQuō repositories; and when there is no LICENSE file, it means the code repository is private, proprietary, and not open-source.  These are standard open-source terms and conditions.
+## Pull requests
 
-Do not commingle multiple contributions on different topics.  Please keep changes small and separate.
+- Keep each pull request focused and explain what it changes and why.
+- Link related issues and include or update relevant tests and documentation.
+- Describe the checks you ran, or note when you could not run them.
 
-When ready, submit a [Pull Request](https://help.github.com/pull-requests) with a clear list of what you've done.
-Always write a clear log message for incremental commits and in the Pull Request descriptions. One-line messages are fine for most incremental commits.
+Contributions must comply with the [Developer Certificate of Origin (DCO) 1.1](https://developercertificate.org), the target repository's license, and [GitHub's site policies](https://docs.github.com/en/site-policy).
 
-After a Pull Request is reviewed, accepted, and _squash merged_ to `main`, we may batch changes before releasing a new official version.  Please be patient with turnaround time.
+## Contact
 
-## Code reviews and administration
-
-If you want to contribute administratively, do code reviews, or provide general user support, we're also currently seeking a few core people to help.  Please contact us if interested.
-
-## Contact info
-
-Need help?  [Contact us](https://forms.gle/cEtaHdF2tK3zSVLy8)
+Need help? [Contact us](https://forms.gle/cEtaHdF2tK3zSVLy8).
