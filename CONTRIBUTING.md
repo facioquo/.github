@@ -6,6 +6,8 @@ Thanks for taking the time to contribute.
 
 Check the target repository's README and existing issues for project-specific guidance. For substantial changes, consider opening an issue to discuss your approach.
 
+Do not report security vulnerabilities in public issues or pull requests. Follow the [Security Policy](SECURITY.md) for private reporting instructions.
+
 Learn: [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/).
 
 ## Pull requests
